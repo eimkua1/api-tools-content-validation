@@ -12,6 +12,9 @@ use PHPUnit\Framework\TestCase;
 
 class InputFilterPluginTest extends TestCase
 {
+    private MvcEvent $event;
+    private InputFilterPlugin $plugin;
+
     protected function setUp(): void
     {
         parent::setUp();

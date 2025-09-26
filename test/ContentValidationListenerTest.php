@@ -1241,7 +1241,6 @@ class ContentValidationListenerTest extends TestCase
     }
 
     /**
-     * @param array $data
      * @group method-specific
      * @dataProvider httpMethodSpecificInputFilters
      */
@@ -2132,7 +2131,6 @@ class ContentValidationListenerTest extends TestCase
 
     /**
      * @group 40 removeEmptyData
-     * @param array $eventParams
      * @return MvcEvent
      */
     public function createGroup40Event(array $eventParams)
@@ -2682,7 +2680,6 @@ class ContentValidationListenerTest extends TestCase
      * What we observed is that the data was being duplicated, as the data and the
      * unknown values were identical.
      *
-     * @param array $params
      * @dataProvider indexedFields
      */
     public function testWhenNoFieldsAreDefinedAndValidatorPassesIndexedArrayDataShouldNotBeDuplicated(
